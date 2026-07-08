@@ -3,7 +3,7 @@ const app = express();
 const PORT = 3000;
 
 
-javascriptconst usuariosRouter = require('./routes/usuarios');
+const usuariosRouter = require('./routes/usuarios');
 app.use('/usuarios', usuariosRouter);
 app.use(express.json());
 
